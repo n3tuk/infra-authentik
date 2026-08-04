@@ -23,11 +23,15 @@ service, via [auth.n3t.uk][n3tuk-auth].
 | ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | ~> 1.15.8 |
 | <a name="requirement_authentik"></a> [authentik](#requirement\_authentik) | 2026.5.0 |
+| <a name="requirement_random"></a> [random](#requirement\_random) | 3.9.0 |
 | <a name="requirement_vault"></a> [vault](#requirement\_vault) | 5.10.1 |
 
 ## Providers
 
-No providers.
+| Name | Version |
+| ---- | ------- |
+| <a name="provider_authentik"></a> [authentik](#provider\_authentik) | 2026.5.0 |
+| <a name="provider_random"></a> [random](#provider\_random) | 3.9.0 |
 
 ## Modules
 
@@ -35,7 +39,16 @@ No modules.
 
 ## Resources
 
-No resources.
+| Name | Type |
+| ---- | ---- |
+| [authentik_application.github_actions](https://registry.terraform.io/providers/goauthentik/authentik/2026.5.0/docs/resources/application) | resource |
+| [authentik_provider_oauth2.github_actions](https://registry.terraform.io/providers/goauthentik/authentik/2026.5.0/docs/resources/provider_oauth2) | resource |
+| [random_string.github_actions_client_secret](https://registry.terraform.io/providers/hashicorp/random/3.9.0/docs/resources/string) | resource |
+| [random_uuid.github_actions_client_id](https://registry.terraform.io/providers/hashicorp/random/3.9.0/docs/resources/uuid) | resource |
+| [authentik_certificate_key_pair.authentik_self_signed](https://registry.terraform.io/providers/goauthentik/authentik/2026.5.0/docs/data-sources/certificate_key_pair) | data source |
+| [authentik_flow.default_authentication_flow](https://registry.terraform.io/providers/goauthentik/authentik/2026.5.0/docs/data-sources/flow) | data source |
+| [authentik_flow.default_authorization_flow](https://registry.terraform.io/providers/goauthentik/authentik/2026.5.0/docs/data-sources/flow) | data source |
+| [authentik_flow.default_invalidation_flow](https://registry.terraform.io/providers/goauthentik/authentik/2026.5.0/docs/data-sources/flow) | data source |
 
 ## Inputs
 
