@@ -306,7 +306,7 @@ tasks:
     cmds:
       - defer: "{{ if .EXIT_CODE }}echo -e '\e[1;31mFailed\e[0m'{{ end }}"
       - defer: echo -n '{{ default "0" .EXIT_CODE }}' > '.terraform/validate'
-      - cmd: "{{ .ROOT_DIR }}/.bin/terraform validate -no-color{{ .arguments }}"
+      - cmd: "{{ .ROOT_DIR }}/.bin/terraform validate -no-color{{ .arguments }} |& tee '.terraform/validate.log'"
       - cmd: echo -e '\e[0;32mPassed\e[0m'
 
   terraform:plan:
