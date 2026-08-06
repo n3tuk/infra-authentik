@@ -35,7 +35,7 @@ permissions: {}
 jobs:
   apply:
     name: Terraform
-    uses: n3tuk/workflows-terraform/.github/workflows/apply.yaml@23436fde48e635edb734a3332cc81fdb1ffcfad6 # v0.1.2
+    uses: n3tuk/workflows-terraform/.github/workflows/apply.yaml@f00d26022740eb1b77c57d60c1bcc52403980468 # v2.1.0
     permissions:
       id-token: write # allow the workflow to create a token for authentication
       contents: read # check out repository
